@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PreGames - test launcher</title>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:#10121c;color:#e8ecff;padding:24px}
+  h1{margin:0 0 4px;font-size:24px}
+  p.sub{margin:0 0 20px;color:#8f98c0;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  a.card{display:block;padding:18px;border-radius:14px;background:#1a1e30;border:1px solid #2a3050;color:inherit;text-decoration:none;transition:transform .12s,border-color .12s}
+  a.card:hover{transform:translateY(-3px);border-color:#ffd166}
+  .card b{display:block;font-size:17px;margin-bottom:6px}
+  .card span{font-size:13px;color:#9aa4cc}
+</style>
+</head>
+<body>
+<h1>PreGames</h1>
+<p class="sub">Bare-bones test launcher. Each game lives in <code>games/&lt;id&gt;/</code> and is fully self-contained (plus the shared <code>engine/</code>).</p>
+<div class="grid" id="list"></div>
+<script>
+  // Add new games here (id = folder name inside games/)
+  var GAMES = [
+    { id: 'pigeon-bombardier', title: 'Pigeon Bombardier', blurb: 'Fly over the city and rain justice on the public. Combos, karma, flying shoes.' }
+  ];
+  var el = document.getElementById('list');
+  GAMES.forEach(function (g) {
+    var a = document.createElement('a');
+    a.className = 'card'; a.href = 'games/' + g.id + '/index.html';
+    a.innerHTML = '<b></b><span></span>';
+    a.firstChild.textContent = g.title; a.lastChild.textContent = g.blurb;
+    el.appendChild(a);
+  });
+</script>
+</body>
+</html>
