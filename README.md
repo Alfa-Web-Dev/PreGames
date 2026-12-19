@@ -30,3 +30,4 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | id | game |
 |----|------|
 | `pigeon-bombardier` | Fly over the city and rain justice on the public |
+| `burger-babel` | Stack a wobbly burger tower for very strange customers |
