@@ -27,7 +27,11 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 `gameover` includes `score` and `best`.
 
 ## Games
-| id | game |
-|----|------|
-| `pigeon-bombardier` | Fly over the city and rain justice on the public |
-| `burger-babel` | Stack a wobbly burger tower for very strange customers |
+<!--GAMES_START-->
+| id | game | genre |
+|----|------|-------|
+| `burger-babel` | Burger Babel - Stack the wobbliest burger for very strange customers. Do not lean. | stacker |
+| `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
+
+**2 games**
+<!--GAMES_END-->

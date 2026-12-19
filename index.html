@@ -21,17 +21,28 @@
 <p class="sub">Bare-bones test launcher. Each game lives in <code>games/&lt;id&gt;/</code> and is fully self-contained (plus the shared <code>engine/</code>).</p>
 <div class="grid" id="list"></div>
 <script>
-  // Add new games here (id = folder name inside games/)
-  var GAMES = [
-    { id: 'pigeon-bombardier', title: 'Pigeon Bombardier', blurb: 'Fly over the city and rain justice on the public. Combos, karma, flying shoes.' },
-    { id: 'burger-babel', title: 'Burger Babel', blurb: 'Stack the wobbliest burger for very strange customers. Do not lean.' }
-  ];
+  /*GAMES_START*/
+var GAMES = [
+  {
+    "id": "burger-babel",
+    "title": "Burger Babel",
+    "genre": "stacker",
+    "blurb": "Stack the wobbliest burger for very strange customers. Do not lean."
+  },
+  {
+    "id": "pigeon-bombardier",
+    "title": "Pigeon Bombardier",
+    "genre": "arcade",
+    "blurb": "Fly over the city and rain justice on the public. Combos, karma, flying shoes."
+  }
+];
+/*GAMES_END*/
   var el = document.getElementById('list');
   GAMES.forEach(function (g) {
     var a = document.createElement('a');
     a.className = 'card'; a.href = 'games/' + g.id + '/index.html';
     a.innerHTML = '<b></b><span></span>';
-    a.firstChild.textContent = g.title; a.lastChild.textContent = g.blurb;
+    a.firstChild.textContent = g.title; a.lastChild.textContent = (g.genre ? g.genre.toUpperCase() + ' - ' : '') + g.blurb;
     el.appendChild(a);
   });
 </script>
