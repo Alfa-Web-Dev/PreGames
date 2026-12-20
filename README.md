@@ -31,7 +31,9 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | id | game | genre |
 |----|------|-------|
 | `burger-babel` | Burger Babel - Stack the wobbliest burger for very strange customers. Do not lean. | stacker |
+| `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
+| `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 
-**2 games**
+**4 games**
 <!--GAMES_END-->
