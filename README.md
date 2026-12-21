@@ -32,9 +32,10 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 |----|------|-------|
 | `burger-babel` | Burger Babel - Stack the wobbliest burger for very strange customers. Do not lean. | stacker |
 | `cat-heist` | Cat Heist - A ninja cat burgles a mansion for one legendary tuna, past sleepy dogs, a murderous vacuum and a parrot with no loyalty. | stealth |
+| `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 
-**5 games**
+**6 games**
 <!--GAMES_END-->
