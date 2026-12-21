@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const metas = fs.readdirSync(path.join(ROOT, 'games'))
-  .filter((d) => fs.existsSync(path.join(ROOT, 'games', d, 'meta.json')) && fs.existsSync(path.join(ROOT, 'games', d, 'index.html')))
+  .filter((d) => fs.existsSync(path.join(ROOT, 'games', d, 'meta.json')) && fs.existsSync(path.join(ROOT, 'games', d, 'index.html')) && fs.existsSync(path.join(ROOT, 'games', d, 'game.js')))
   .map((d) => JSON.parse(fs.readFileSync(path.join(ROOT, 'games', d, 'meta.json'), 'utf8')))
   .sort((a, b) => a.title.localeCompare(b.title));
 function patch(file, start, end, body) {
