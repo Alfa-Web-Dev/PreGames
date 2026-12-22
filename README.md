@@ -34,11 +34,12 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `cat-heist` | Cat Heist - A ninja cat burgles a mansion for one legendary tuna, past sleepy dogs, a murderous vacuum and a parrot with no loyalty. | stealth |
 | `gnome-defense` | Gnome Defense - Garden gnomes, a flamingo sniper and angry beehives defend the Prize Tomato from snails, raccoons in trenchcoats and one extremely rude goose. | tower-defense |
 | `grandma-drift` | Grandma Drift - Grandma delivers hot pies across town in a wood-panel wagon. Handbrake-drift the corners, flatten cones, outrun the Neighborhood Watch golf carts. | racing |
+| `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
 | `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `penguin-rocket` | Penguin Rocket - A penguin with a pathetic homemade launcher and a very big dream: the Moon. Upgrade, bounce off whales, avoid seagulls. | launcher |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 
-**9 games**
+**10 games**
 <!--GAMES_END-->
