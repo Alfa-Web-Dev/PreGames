@@ -44,6 +44,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `reel-pelican` | Reel Pelican - A grumpy pelican fishes to pay rent to a landlord seagull. Dive, dodge jellyfish and sharks, fill the net, sell, upgrade. Miss the rent and you're evicted. | fishing |
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
+| `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**14 games**
+**15 games**
 <!--GAMES_END-->
