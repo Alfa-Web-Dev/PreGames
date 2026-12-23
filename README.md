@@ -37,10 +37,11 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
 | `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
+| `meatball-mania` | Meatball Mania - Italian-restaurant pinball with a meatball that has googly eyes. Pepperoni bumpers, mushroom targets, a pizza oven multiball and Nonna's jackpot. | pinball |
 | `penguin-rocket` | Penguin Rocket - A penguin with a pathetic homemade launcher and a very big dream: the Moon. Upgrade, bounce off whales, avoid seagulls. | launcher |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 
-**11 games**
+**12 games**
 <!--GAMES_END-->
