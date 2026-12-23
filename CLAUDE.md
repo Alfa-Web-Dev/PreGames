@@ -18,6 +18,12 @@ The owner's words, summarised. These apply to every session working in this repo
 - Everything drawn in code. No external assets / CDNs.
 - Full checklist: see `CONTRIBUTING.md`.
 
+## Visual style (owner feedback, ALWAYS follow)
+- Owner liked Turbo Raccoon: games are 2D canvas but **must give a 3D feel**. All future games: stay 2D code-drawn, but add depth:
+  pseudo-3D / perspective projection (road, lanes, tunnels), parallax layers, scaling sprites by distance, soft drop shadows, rim/gradient
+  lighting, camera tilt/zoom/shake, fog/haze, 2.5D isometric or angled-top-down views, thick outlines + highlights on objects.
+  Avoid flat, purely-2D looking screens.
+
 ## Workflow rules
 - Build **one game at a time**, then verify, then push. The owner says "next" for the next game.
 - **Write games directly yourself.** Do NOT delegate games to sub-agents: they exhaust the usage limit and leave half-written
@@ -29,7 +35,7 @@ The owner's words, summarised. These apply to every session working in this repo
 - Reply to the owner in short **Hinglish**, honest about weaknesses (what was not tested by hand), no long recaps.
 
 ## Existing games (keep variety - next ideas must differ in genre)
-pigeon-bombardier (arcade bomber), burger-babel (stacker), llama-blaster (twin-stick), sushi-sprint (rhythm),
+turbo-raccoon (pseudo-3D racer), reel-pelican (fishing), fridge-fight (card battler), meatball-mania (pinball), pigeon-bombardier (arcade bomber), burger-babel (stacker), llama-blaster (twin-stick), sushi-sprint (rhythm),
 cat-heist (stealth), jelly-jump (vertical platformer), penguin-rocket (launch + upgrades).
 Backlog: grandma-drift (top-down drifting), wobbly-chef (physics), plus new genres: tower defense, match-3 with chaos,
 fishing, boss-rush, bullet hell, racing, golf, card battler, farming, whack-a-mole, pinball, koala-cannon, etc.
