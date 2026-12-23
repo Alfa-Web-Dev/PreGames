@@ -32,6 +32,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 |----|------|-------|
 | `burger-babel` | Burger Babel - Stack the wobbliest burger for very strange customers. Do not lean. | stacker |
 | `cat-heist` | Cat Heist - A ninja cat burgles a mansion for one legendary tuna, past sleepy dogs, a murderous vacuum and a parrot with no loyalty. | stealth |
+| `fridge-fight` | Fridge Fight - Sir Cheddar climbs the fridge, fighting angry leftovers with a deck of cheese puns. Build your deck, upgrade at rest stops, beat the Freezer Beast. | card battler |
 | `gnome-defense` | Gnome Defense - Garden gnomes, a flamingo sniper and angry beehives defend the Prize Tomato from snails, raccoons in trenchcoats and one extremely rude goose. | tower-defense |
 | `grandma-drift` | Grandma Drift - Grandma delivers hot pies across town in a wood-panel wagon. Handbrake-drift the corners, flatten cones, outrun the Neighborhood Watch golf carts. | racing |
 | `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
@@ -44,5 +45,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 
-**13 games**
+**14 games**
 <!--GAMES_END-->
