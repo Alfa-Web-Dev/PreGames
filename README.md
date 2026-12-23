@@ -39,6 +39,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `meatball-mania` | Meatball Mania - Italian-restaurant pinball with a meatball that has googly eyes. Pepperoni bumpers, mushroom targets, a pizza oven multiball and Nonna's jackpot. | pinball |
+| `nugget-run` | Nugget Run - A chicken nugget flees a hangry giant chef down a pseudo-3D kitchen counter. Switch lanes, jump butter, slide under pans, grab fries, unlock upgrades. | endless runner |
 | `penguin-rocket` | Penguin Rocket - A penguin with a pathetic homemade launcher and a very big dream: the Moon. Upgrade, bounce off whales, avoid seagulls. | launcher |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
 | `reel-pelican` | Reel Pelican - A grumpy pelican fishes to pay rent to a landlord seagull. Dive, dodge jellyfish and sharks, fill the net, sell, upgrade. Miss the rent and you're evicted. | fishing |
@@ -46,5 +47,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**15 games**
+**16 games**
 <!--GAMES_END-->
