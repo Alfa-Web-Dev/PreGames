@@ -35,6 +35,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `fridge-fight` | Fridge Fight - Sir Cheddar climbs the fridge, fighting angry leftovers with a deck of cheese puns. Build your deck, upgrade at rest stops, beat the Freezer Beast. | card battler |
 | `gnome-defense` | Gnome Defense - Garden gnomes, a flamingo sniper and angry beehives defend the Prize Tomato from snails, raccoons in trenchcoats and one extremely rude goose. | tower-defense |
 | `grandma-drift` | Grandma Drift - Grandma delivers hot pies across town in a wood-panel wagon. Handbrake-drift the corners, flatten cones, outrun the Neighborhood Watch golf carts. | racing |
+| `gutterball-gang` | Gutterball Gang - Real 10-frame bowling with physics pins, hook spin, oil slicks, rubber-duck bumpers and a flaming ball after strikes. Beat Granny Gertrude, Tony the Tortoise and Count Spareula in a 3-match tournament. | bowling |
 | `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
 | `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
@@ -49,5 +50,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**18 games**
+**19 games**
 <!--GAMES_END-->
