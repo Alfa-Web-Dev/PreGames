@@ -45,8 +45,9 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
 | `reel-pelican` | Reel Pelican - A grumpy pelican fishes to pay rent to a landlord seagull. Dive, dodge jellyfish and sharks, fill the net, sell, upgrade. Miss the rent and you're evicted. | fishing |
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
+| `slippery-seal` | Slippery Seal - Sheldon the Seal can't stop sliding. Plan your slides across an angled ice slab, eat every fish, dodge water holes and reach the igloo. 30 solver-verified levels, undo, hints and a penguin who is no help. | ice-sliding puzzle |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**17 games**
+**18 games**
 <!--GAMES_END-->
