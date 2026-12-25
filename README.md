@@ -44,6 +44,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `nugget-run` | Nugget Run - A chicken nugget flees a hangry giant chef down a pseudo-3D kitchen counter. Switch lanes, jump butter, slide under pans, grab fries, unlock upgrades. | endless runner |
 | `penguin-rocket` | Penguin Rocket - A penguin with a pathetic homemade launcher and a very big dream: the Moon. Upgrade, bounce off whales, avoid seagulls. | launcher |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
+| `pinata-party` | Pinata Party - Perspective brick-breaker at a fiesta: bounce candy balls off a sombrero to smash piñatas, catch falling power-ups (multiball, fireball, confetti lasers) and beat Don Piñata, the boss every 5th level. | breakout |
 | `reel-pelican` | Reel Pelican - A grumpy pelican fishes to pay rent to a landlord seagull. Dive, dodge jellyfish and sharks, fill the net, sell, upgrade. Miss the rent and you're evicted. | fishing |
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
 | `slippery-seal` | Slippery Seal - Sheldon the Seal can't stop sliding. Plan your slides across an angled ice slab, eat every fish, dodge water holes and reach the igloo. 30 solver-verified levels, undo, hints and a penguin who is no help. | ice-sliding puzzle |
@@ -51,5 +52,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**20 games**
+**21 games**
 <!--GAMES_END-->
