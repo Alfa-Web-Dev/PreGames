@@ -49,11 +49,12 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `pillow-fight` | Pillow Fight Club - Punch-Out style pillow fighting. Read each opponent's tells, dodge or block, counter, and build stars for a super smash. Six absurd champions from Pete the Pigeon to the Golden Goose. | boxing boss-rush |
 | `pinata-party` | Pinata Party - Perspective brick-breaker at a fiesta: bounce candy balls off a sombrero to smash piñatas, catch falling power-ups (multiball, fireball, confetti lasers) and beat Don Piñata, the boss every 5th level. | breakout |
 | `reel-pelican` | Reel Pelican - A grumpy pelican fishes to pay rent to a landlord seagull. Dive, dodge jellyfish and sharks, fill the net, sell, upgrade. Miss the rent and you're evicted. | fishing |
+| `saloon-showdown` | Saloon Showdown - Sheriff Cluck defends a pseudo-3D Wild West street from raccoon outlaws. Shoot the bandits before they draw, spare the mayor and granny, blow up TNT barrels, use Dead Eye slow-mo and beat the Big Bad Rooster. | western gallery shooter |
 | `sheep-golf` | Sheep Golf - Mini-golf where the ball is a very reluctant sheep. 9 holes of windmills, bumpers, teleporters, sliding doors and water. Baa-dies and Bogbaas. | golf |
 | `slippery-seal` | Slippery Seal - Sheldon the Seal can't stop sliding. Plan your slides across an angled ice slab, eat every fish, dodge water holes and reach the igloo. 30 solver-verified levels, undo, hints and a penguin who is no help. | ice-sliding puzzle |
 | `sushi-sprint` | Sushi Sprint - Serve the right sushi to a penguin, a samurai and a katana grandma on the beat. Do NOT serve the wasabi bomb. | rhythm |
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**24 games**
+**25 games**
 <!--GAMES_END-->
