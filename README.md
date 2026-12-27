@@ -44,6 +44,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `meatball-mania` | Meatball Mania - Italian-restaurant pinball with a meatball that has googly eyes. Pepperoni bumpers, mushroom targets, a pizza oven multiball and Nonna's jackpot. | pinball |
 | `mole-mayhem` | Mole Mayhem - Defend your garden from helmet moles, bomb moles and the Mole King with a giant mallet. Don't whack Granny. Perspective lawn, combos, power-ups and boss waves. | whack-a-mole |
+| `mop-knight` | Mop Knight - Turn-based roguelike in an angled 3D dungeon. A janitor with a mop descends ten floors of procedural rooms, fights rats, slimes, archers and ogres, finds plungers, bombs and bucket helmets, and mops up the Dust Bunny King. | roguelike dungeon crawler |
 | `nugget-run` | Nugget Run - A chicken nugget flees a hangry giant chef down a pseudo-3D kitchen counter. Switch lanes, jump butter, slide under pans, grab fries, unlock upgrades. | endless runner |
 | `penguin-rocket` | Penguin Rocket - A penguin with a pathetic homemade launcher and a very big dream: the Moon. Upgrade, bounce off whales, avoid seagulls. | launcher |
 | `pigeon-bombardier` | Pigeon Bombardier - Fly over the city and rain justice on the public. Combos, karma, flying shoes. | arcade |
@@ -57,5 +58,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**26 games**
+**27 games**
 <!--GAMES_END-->
