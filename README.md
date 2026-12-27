@@ -32,6 +32,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 |----|------|-------|
 | `burger-babel` | Burger Babel - Stack the wobbliest burger for very strange customers. Do not lean. | stacker |
 | `cat-heist` | Cat Heist - A ninja cat burgles a mansion for one legendary tuna, past sleepy dogs, a murderous vacuum and a parrot with no loyalty. | stealth |
+| `cheese-chase` | Cheese Chase - Pac-Man style chase in a tilted 3D cheese factory. A mouse eats every crumb while four cats with different AI hunt it. Grab Mega Cheese to turn the tables, hit the tunnels, and survive a new procedural maze every level. | maze chase |
 | `cow-snatchers` | Cow Snatchers - Fly a saucer over a moonlit farm and tractor-beam the herd before time runs out. Dodge shotgun farmers, dogs and army missiles, beat the Combine Harvester boss, and upgrade your UFO between nights. | UFO abduction action |
 | `fridge-fight` | Fridge Fight - Sir Cheddar climbs the fridge, fighting angry leftovers with a deck of cheese puns. Build your deck, upgrade at rest stops, beat the Freezer Beast. | card battler |
 | `fruit-fiasco` | Fruit Fiasco - Match-3 with chaos: swap panicky fruit on a tilted table, build striped, blast and rainbow specials, crack ice, smash crates, stop spreading goo, and survive the Gremlin. 20 goal-based levels with stars. | match-3 |
@@ -56,5 +57,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**25 games**
+**26 games**
 <!--GAMES_END-->
