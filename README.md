@@ -37,6 +37,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `fridge-fight` | Fridge Fight - Sir Cheddar climbs the fridge, fighting angry leftovers with a deck of cheese puns. Build your deck, upgrade at rest stops, beat the Freezer Beast. | card battler |
 | `fruit-fiasco` | Fruit Fiasco - Match-3 with chaos: swap panicky fruit on a tilted table, build striped, blast and rainbow specials, crack ice, smash crates, stop spreading goo, and survive the Gremlin. 20 goal-based levels with stars. | match-3 |
 | `gnome-defense` | Gnome Defense - Garden gnomes, a flamingo sniper and angry beehives defend the Prize Tomato from snails, raccoons in trenchcoats and one extremely rude goose. | tower-defense |
+| `gnome-sweet-gnome` | Gnome Sweet Gnome - Garden gnomes, a sniper flamingo and one exploding gnome defend the Prize Tomato from squirrels, snails, crows and a very rude raccoon king. | tower defense |
 | `grandma-drift` | Grandma Drift - Grandma delivers hot pies across town in a wood-panel wagon. Handbrake-drift the corners, flatten cones, outrun the Neighborhood Watch golf carts. | racing |
 | `gutterball-gang` | Gutterball Gang - Real 10-frame bowling with physics pins, hook spin, oil slicks, rubber-duck bumpers and a flaming ball after strikes. Beat Granny Gertrude, Tony the Tortoise and Count Spareula in a 3-match tournament. | bowling |
 | `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
@@ -59,5 +60,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**28 games**
+**29 games**
 <!--GAMES_END-->
