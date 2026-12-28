@@ -41,6 +41,7 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `gutterball-gang` | Gutterball Gang - Real 10-frame bowling with physics pins, hook spin, oil slicks, rubber-duck bumpers and a flaming ball after strikes. Beat Granny Gertrude, Tony the Tortoise and Count Spareula in a 3-match tournament. | bowling |
 | `hamster-hell` | Hamster Hell - A hamster in a space-ball fights the household: Roomba Prime, the Toaster Overlord and one extremely fluffy cat. Weave through crumbs, graze, bomb, survive. | bullet-hell |
 | `jelly-jump` | Jelly Jump - A wobbly jelly with a huge ego bounces up the candy-kitchen tower to escape a very clean, very angry sponge. | platformer |
+| `koala-cannon` | Koala Cannon - Fire koalas from a cannon to smash the wooden, stone, glass and TNT fortresses of the Rude Possums. Real block physics, four koala abilities, 12 levels with stars, and a pseudo-3D outback. | physics destruction |
 | `llama-blaster` | Llama Blaster - One heroic llama, one barn, and a truly unreasonable number of angry garden gnomes. Spit happens. | arena shooter |
 | `meatball-mania` | Meatball Mania - Italian-restaurant pinball with a meatball that has googly eyes. Pepperoni bumpers, mushroom targets, a pizza oven multiball and Nonna's jackpot. | pinball |
 | `mole-mayhem` | Mole Mayhem - Defend your garden from helmet moles, bomb moles and the Mole King with a giant mallet. Don't whack Granny. Perspective lawn, combos, power-ups and boss waves. | whack-a-mole |
@@ -58,5 +59,5 @@ Every game can be embedded with an `<iframe src="games/<id>/index.html">`. Games
 | `taco-truck` | Taco Truck Tuesday - Run a taco truck for a crowd of dinosaurs, pigeons, ghosts and one very picky granny. Grill the meat (don't burn it), build exact orders, shoo the raccoon, pay rent and upgrade your truck. | time-management cooking |
 | `turbo-raccoon` | Turbo Raccoon - Outrun-style pseudo-3D racer: a raccoon on a scooter delivers a stolen pizza across 5 stages. Beat the clock, dodge traffic, grab pepperoni, keep the slices alive. | racing |
 
-**27 games**
+**28 games**
 <!--GAMES_END-->
